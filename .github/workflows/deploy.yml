@@ -1,0 +1,23 @@
+name: Deploy OrionHub
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # permite disparar manualmente pelo GitHub também
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          script: |
+            cd ~/orionhub/backend  && git pull origin main
+            cd ~/orionhub/frontend && git pull origin main
+            cd ~/orionhub/infra    && git pull origin main
+            docker compose up -d --build
+            docker image prune -f
