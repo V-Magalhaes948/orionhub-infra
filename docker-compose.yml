@@ -79,9 +79,6 @@ services:
         condition: service_healthy
     networks:
       - orionhub_net
-    # sem "ports" — a api fala com ele via evolution-api:8080 dentro da rede.
-    # se precisar do Manager UI no navegador, exponha via Nginx com auth,
-    # não abra a porta 8080 crua pro IP público.
 
   api:
     build:
