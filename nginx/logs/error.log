@@ -1,0 +1,185 @@
+2026/07/27 18:15:33 [notice] 1#1: using the "epoll" event method
+2026/07/27 18:15:33 [notice] 1#1: nginx/1.31.3
+2026/07/27 18:15:33 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/27 18:15:33 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/27 18:15:33 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/27 18:15:33 [notice] 1#1: start worker processes
+2026/07/27 18:15:33 [notice] 1#1: start worker process 21
+2026/07/27 18:15:33 [notice] 1#1: start worker process 22
+2026/07/27 18:15:33 [notice] 1#1: start worker process 23
+2026/07/27 18:15:33 [notice] 1#1: start worker process 24
+2026/07/27 18:15:34 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/00/0000000001 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:15:34 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/00/0000000002 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/index-DpWfhHSC.css HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-DpWfhHSC.css", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:15:40 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/00/0000000003 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:15:40 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/00/0000000004 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/schemas-Dn2b643s.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/schemas-Dn2b643s.js", host: "orionhub.space"
+2026/07/27 18:15:40 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/00/0000000005 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:15:40 [warn] 21#21: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/00/0000000006 while reading upstream, client: 205.188.37.14, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:15:47 [warn] 23#23: *29 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/00/0000000007 while reading upstream, client: 54.70.53.60, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:15:47 [warn] 23#23: *29 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/00/0000000008 while reading upstream, client: 54.70.53.60, server: orionhub.space, request: "GET /assets/index-DpWfhHSC.css HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-DpWfhHSC.css", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:15:48 [warn] 23#23: *29 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/00/0000000009 while reading upstream, client: 54.70.53.60, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:17:34 [warn] 21#21: *120 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/01/0000000010 while reading upstream, client: 34.132.187.133, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:17:34 [warn] 21#21: *120 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/01/0000000011 while reading upstream, client: 34.132.187.133, server: orionhub.space, request: "GET /assets/jsx-runtime-BOJeYVq6.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/jsx-runtime-BOJeYVq6.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:17:34 [warn] 21#21: *120 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/01/0000000012 while reading upstream, client: 34.132.187.133, server: orionhub.space, request: "GET /assets/index-DpWfhHSC.css HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-DpWfhHSC.css", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:17:35 [warn] 21#21: *120 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/01/0000000013 while reading upstream, client: 34.132.187.133, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:17:35 [warn] 21#21: *120 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/01/0000000014 while reading upstream, client: 34.132.187.133, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 18:19:06 [warn] 22#22: *171 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/01/0000000015 while reading upstream, client: 77.220.193.180, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:19:19 [warn] 22#22: *179 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/01/0000000016 while reading upstream, client: 188.246.226.157, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 18:22:13 [warn] 22#22: *243 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/01/0000000017 while reading upstream, client: 185.61.221.182, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:22:26 [warn] 22#22: *260 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/01/0000000018 while reading upstream, client: 188.124.54.185, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 18:25:52 [warn] 24#24: *333 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/01/0000000019 while reading upstream, client: 77.220.194.77, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:26:05 [warn] 24#24: *343 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/02/0000000020 while reading upstream, client: 5.189.239.80, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 18:27:40 [warn] 23#23: *401 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/02/0000000021 while reading upstream, client: 49.13.211.144, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75"
+2026/07/27 18:29:23 [warn] 23#23: *432 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/02/0000000022 while reading upstream, client: 185.61.223.143, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:29:36 [warn] 23#23: *443 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/02/0000000023 while reading upstream, client: 188.246.226.157, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 18:33:19 [warn] 23#23: *525 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/02/0000000024 while reading upstream, client: 45.66.211.73, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 18:33:31 [warn] 21#21: *535 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/02/0000000025 while reading upstream, client: 188.124.54.185, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 18:36:26 [warn] 21#21: *602 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/02/0000000026 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "217.216.85.75", referrer: "https://217.216.85.75/"
+2026/07/27 18:36:26 [warn] 21#21: *602 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/02/0000000027 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/jsx-runtime-BOJeYVq6.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/jsx-runtime-BOJeYVq6.js", host: "217.216.85.75", referrer: "https://217.216.85.75/"
+2026/07/27 18:36:26 [warn] 21#21: *601 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/02/0000000028 while reading upstream, client: 115.70.61.55, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "217.216.85.75", referrer: "https://217.216.85.75/"
+2026/07/27 18:36:31 [warn] 21#21: *617 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/02/0000000029 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75", referrer: "https://217.216.85.75/"
+2026/07/27 18:36:31 [warn] 21#21: *617 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/03/0000000030 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/schemas-Dn2b643s.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/schemas-Dn2b643s.js", host: "217.216.85.75", referrer: "https://217.216.85.75/login"
+2026/07/27 18:36:31 [warn] 21#21: *601 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/03/0000000031 while reading upstream, client: 115.70.61.55, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75", referrer: "https://217.216.85.75/login"
+2026/07/27 18:36:32 [warn] 21#21: *617 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/03/0000000032 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "217.216.85.75", referrer: "https://217.216.85.75/login"
+2026/07/27 18:36:33 [warn] 21#21: *601 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/03/0000000033 while reading upstream, client: 115.70.61.55, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "217.216.85.75", referrer: "https://217.216.85.75/login"
+2026/07/27 18:37:41 [warn] 21#21: *652 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/03/0000000034 while reading upstream, client: 115.70.61.55, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "217.216.85.75"
+2026/07/27 18:37:52 [warn] 21#21: *656 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/03/0000000035 while reading upstream, client: 184.67.103.238, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "217.216.85.75"
+2026/07/27 19:17:13 [warn] 22#22: *828 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/03/0000000036 while reading upstream, client: 192.42.116.17, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 19:25:54 [warn] 24#24: *851 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/03/0000000037 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 19:25:54 [warn] 24#24: *851 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/03/0000000038 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/index-DpWfhHSC.css HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-DpWfhHSC.css", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 19:25:54 [warn] 24#24: *852 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/03/0000000039 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 19:25:59 [warn] 24#24: *851 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/04/0000000040 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 19:26:00 [warn] 24#24: *851 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/04/0000000041 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 19:26:00 [warn] 24#24: *851 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/04/0000000042 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 19:26:03 [warn] 24#24: *852 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/04/0000000043 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 19:26:03 [warn] 24#24: *852 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/04/0000000044 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 19:26:03 [warn] 24#24: *852 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/04/0000000045 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 19:27:24 [warn] 24#24: *875 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/04/0000000046 while reading upstream, client: 120.88.115.8, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space"
+2026/07/27 19:49:30 [warn] 24#24: *884 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/04/0000000047 while reading upstream, client: 54.90.125.20, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space"
+2026/07/27 20:36:23 [warn] 23#23: *938 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/04/0000000048 while reading upstream, client: 199.45.155.71, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75"
+2026/07/27 21:20:53 [warn] 22#22: *992 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/04/0000000049 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 21:20:53 [warn] 22#22: *992 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/05/0000000050 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/jsx-runtime-BOJeYVq6.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/jsx-runtime-BOJeYVq6.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 21:20:54 [warn] 22#22: *991 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/05/0000000051 while reading upstream, client: 152.230.40.176, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 21:21:00 [warn] 22#22: *991 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/05/0000000052 while reading upstream, client: 152.230.40.176, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:21:00 [warn] 22#22: *991 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/05/0000000053 while reading upstream, client: 152.230.40.176, server: orionhub.space, request: "GET /assets/schemas-Dn2b643s.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/schemas-Dn2b643s.js", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:21:00 [warn] 22#22: *991 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/05/0000000054 while reading upstream, client: 152.230.40.176, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:21:00 [warn] 22#22: *1004 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/05/0000000055 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/07/27 21:21:00 [warn] 22#22: *1004 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/05/0000000056 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/schemas-Dn2b643s.js HTTP/2.0", upstream: "http://172.19.0.6:80/assets/schemas-Dn2b643s.js", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:21:00 [warn] 22#22: *1004 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/05/0000000057 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:21:02 [warn] 22#22: *1004 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/05/0000000058 while reading upstream, client: 78.148.77.210, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/07/27 21:34:55 [warn] 24#24: *1047 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/05/0000000059 while reading upstream, client: 66.132.224.81, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75"
+2026/07/27 21:35:23 [warn] 23#23: *1057 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/06/0000000060 while reading upstream, client: 66.132.224.81, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "217.216.85.75"
+2026/07/27 22:16:39 [warn] 21#21: *1282 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/06/0000000061 while reading upstream, client: 64.89.161.82, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/1.1", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "orionhub.space"
+2026/07/27 22:16:39 [warn] 21#21: *1273 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/06/0000000062 while reading upstream, client: 64.89.161.82, server: orionhub.space, request: "GET /assets/index-i0KJWKkn.js HTTP/1.1", upstream: "http://172.19.0.6:80/assets/index-i0KJWKkn.js", host: "www.orionhub.space"
+2026/07/27 22:20:12 [notice] 32#32: signal process started
+2026/07/27 22:20:12 [notice] 1#1: signal 1 (SIGHUP) received from 32, reconfiguring
+2026/07/27 22:20:12 [notice] 1#1: reconfiguring
+2026/07/27 22:20:12 [notice] 1#1: using the "epoll" event method
+2026/07/27 22:20:12 [notice] 1#1: start worker processes
+2026/07/27 22:20:12 [notice] 1#1: start worker process 38
+2026/07/27 22:20:12 [notice] 1#1: start worker process 39
+2026/07/27 22:20:12 [notice] 1#1: start worker process 40
+2026/07/27 22:20:12 [notice] 1#1: start worker process 41
+2026/07/27 22:20:12 [notice] 21#21: gracefully shutting down
+2026/07/27 22:20:12 [notice] 24#24: gracefully shutting down
+2026/07/27 22:20:12 [notice] 22#22: gracefully shutting down
+2026/07/27 22:20:12 [notice] 23#23: gracefully shutting down
+2026/07/27 22:20:12 [notice] 21#21: exiting
+2026/07/27 22:20:12 [notice] 22#22: exiting
+2026/07/27 22:20:12 [notice] 24#24: exiting
+2026/07/27 22:20:12 [notice] 23#23: exiting
+2026/07/27 22:20:12 [notice] 22#22: exit
+2026/07/27 22:20:12 [notice] 23#23: exit
+2026/07/27 22:20:12 [notice] 24#24: exit
+2026/07/27 22:20:12 [notice] 21#21: exit
+2026/07/27 22:20:12 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/27 22:20:12 [notice] 1#1: worker process 21 exited with code 0
+2026/07/27 22:20:12 [notice] 1#1: worker process 24 exited with code 0
+2026/07/27 22:20:12 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:20:12 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/27 22:20:12 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/27 22:20:12 [notice] 1#1: worker process 22 exited with code 0
+2026/07/27 22:20:12 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:20:12 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/27 22:20:12 [notice] 1#1: worker process 23 exited with code 0
+2026/07/27 22:20:12 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:26:27 [notice] 48#48: signal process started
+2026/07/27 22:26:27 [notice] 1#1: signal 1 (SIGHUP) received from 48, reconfiguring
+2026/07/27 22:26:27 [notice] 1#1: reconfiguring
+2026/07/27 22:26:27 [notice] 1#1: using the "epoll" event method
+2026/07/27 22:26:27 [notice] 1#1: start worker processes
+2026/07/27 22:26:27 [notice] 1#1: start worker process 54
+2026/07/27 22:26:27 [notice] 1#1: start worker process 55
+2026/07/27 22:26:27 [notice] 1#1: start worker process 56
+2026/07/27 22:26:27 [notice] 1#1: start worker process 57
+2026/07/27 22:26:27 [notice] 38#38: gracefully shutting down
+2026/07/27 22:26:27 [notice] 41#41: gracefully shutting down
+2026/07/27 22:26:27 [notice] 38#38: exiting
+2026/07/27 22:26:27 [notice] 41#41: exiting
+2026/07/27 22:26:27 [notice] 39#39: gracefully shutting down
+2026/07/27 22:26:27 [notice] 40#40: gracefully shutting down
+2026/07/27 22:26:27 [notice] 38#38: exit
+2026/07/27 22:26:27 [notice] 41#41: exit
+2026/07/27 22:26:27 [notice] 40#40: exiting
+2026/07/27 22:26:27 [notice] 39#39: exiting
+2026/07/27 22:26:27 [notice] 39#39: exit
+2026/07/27 22:26:27 [notice] 40#40: exit
+2026/07/27 22:26:27 [notice] 1#1: signal 17 (SIGCHLD) received from 41
+2026/07/27 22:26:27 [notice] 1#1: worker process 41 exited with code 0
+2026/07/27 22:26:27 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:26:27 [notice] 1#1: signal 17 (SIGCHLD) received from 38
+2026/07/27 22:26:27 [notice] 1#1: worker process 38 exited with code 0
+2026/07/27 22:26:27 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:26:27 [notice] 1#1: signal 17 (SIGCHLD) received from 39
+2026/07/27 22:26:27 [notice] 1#1: worker process 39 exited with code 0
+2026/07/27 22:26:27 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:26:27 [notice] 1#1: signal 17 (SIGCHLD) received from 40
+2026/07/27 22:26:27 [notice] 1#1: worker process 40 exited with code 0
+2026/07/27 22:26:27 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:28:20 [notice] 64#64: signal process started
+2026/07/27 22:28:20 [notice] 1#1: signal 1 (SIGHUP) received from 64, reconfiguring
+2026/07/27 22:28:20 [notice] 1#1: reconfiguring
+2026/07/27 22:28:20 [notice] 1#1: using the "epoll" event method
+2026/07/27 22:28:20 [notice] 1#1: start worker processes
+2026/07/27 22:28:20 [notice] 1#1: start worker process 70
+2026/07/27 22:28:20 [notice] 1#1: start worker process 71
+2026/07/27 22:28:20 [notice] 1#1: start worker process 72
+2026/07/27 22:28:20 [notice] 1#1: start worker process 73
+2026/07/27 22:28:20 [notice] 54#54: gracefully shutting down
+2026/07/27 22:28:20 [notice] 56#56: gracefully shutting down
+2026/07/27 22:28:20 [notice] 54#54: exiting
+2026/07/27 22:28:20 [notice] 56#56: exiting
+2026/07/27 22:28:20 [notice] 54#54: exit
+2026/07/27 22:28:20 [notice] 55#55: gracefully shutting down
+2026/07/27 22:28:20 [notice] 56#56: exit
+2026/07/27 22:28:20 [notice] 55#55: exiting
+2026/07/27 22:28:20 [notice] 55#55: exit
+2026/07/27 22:28:20 [notice] 57#57: gracefully shutting down
+2026/07/27 22:28:20 [notice] 57#57: exiting
+2026/07/27 22:28:20 [notice] 57#57: exit
+2026/07/27 22:28:20 [notice] 1#1: signal 17 (SIGCHLD) received from 54
+2026/07/27 22:28:20 [notice] 1#1: worker process 54 exited with code 0
+2026/07/27 22:28:20 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:28:20 [notice] 1#1: signal 17 (SIGCHLD) received from 57
+2026/07/27 22:28:20 [notice] 1#1: worker process 56 exited with code 0
+2026/07/27 22:28:20 [notice] 1#1: worker process 57 exited with code 0
+2026/07/27 22:28:20 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:28:20 [notice] 1#1: signal 17 (SIGCHLD) received from 55
+2026/07/27 22:28:20 [notice] 1#1: worker process 55 exited with code 0
+2026/07/27 22:28:20 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/27 22:28:37 [error] 70#70: *1408 limiting requests, excess: 20.800 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1412 limiting requests, excess: 20.780 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1411 limiting requests, excess: 20.740 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 70#70: *1410 limiting requests, excess: 20.740 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 70#70: *1401 limiting requests, excess: 20.710 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1413 limiting requests, excess: 20.670 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 71#71: *1427 limiting requests, excess: 20.580 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1416 limiting requests, excess: 20.560 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1417 limiting requests, excess: 20.500 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1420 limiting requests, excess: 20.450 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 71#71: *1419 limiting requests, excess: 20.410 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1414 limiting requests, excess: 20.370 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1422 limiting requests, excess: 20.320 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 71#71: *1425 limiting requests, excess: 20.280 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 72#72: *1423 limiting requests, excess: 20.240 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 71#71: *1426 limiting requests, excess: 20.230 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/27 22:28:37 [error] 71#71: *1428 limiting requests, excess: 20.210 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
