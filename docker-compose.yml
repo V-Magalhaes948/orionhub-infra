@@ -86,7 +86,7 @@ services:
   api:
     build:
       context: ../backend
-      dockerfile: Dockerfile
+      dockerfile: Docker/Dockerfile
     restart: unless-stopped
     environment:
       - NODE_ENV=production
@@ -152,11 +152,10 @@ services:
 
   certbot:
     image: certbot/certbot
+    profiles: ["tools"]
     volumes:
       - certbot_certs:/etc/letsencrypt
       - certbot_www:/var/www/certbot
-    # não fica rodando; é chamado sob demanda (emissão/renovação)
-    entrypoint: "true"
 
 volumes:
   db_data:
