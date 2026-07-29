@@ -498,3 +498,66 @@
 2026/07/28 23:58:55 [notice] 1#1: signal 17 (SIGCHLD) received from 23
 2026/07/28 23:58:55 [notice] 1#1: worker process 23 exited with code 0
 2026/07/28 23:58:55 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:03:54 [notice] 64#64: signal process started
+2026/07/29 00:03:54 [notice] 1#1: signal 1 (SIGHUP) received from 64, reconfiguring
+2026/07/29 00:03:54 [notice] 1#1: reconfiguring
+2026/07/29 00:03:54 [notice] 1#1: using the "epoll" event method
+2026/07/29 00:03:54 [notice] 1#1: start worker processes
+2026/07/29 00:03:54 [notice] 1#1: start worker process 70
+2026/07/29 00:03:54 [notice] 1#1: start worker process 71
+2026/07/29 00:03:54 [notice] 1#1: start worker process 72
+2026/07/29 00:03:54 [notice] 1#1: start worker process 73
+2026/07/29 00:03:54 [notice] 48#48: gracefully shutting down
+2026/07/29 00:03:54 [notice] 51#51: gracefully shutting down
+2026/07/29 00:03:54 [notice] 50#50: gracefully shutting down
+2026/07/29 00:03:54 [notice] 49#49: gracefully shutting down
+2026/07/29 00:03:54 [notice] 51#51: exiting
+2026/07/29 00:03:54 [notice] 49#49: exiting
+2026/07/29 00:03:54 [notice] 50#50: exiting
+2026/07/29 00:03:54 [notice] 48#48: exiting
+2026/07/29 00:03:54 [notice] 50#50: exit
+2026/07/29 00:03:54 [notice] 51#51: exit
+2026/07/29 00:03:54 [notice] 48#48: exit
+2026/07/29 00:03:54 [notice] 49#49: exit
+2026/07/29 00:03:54 [notice] 1#1: signal 17 (SIGCHLD) received from 51
+2026/07/29 00:03:54 [notice] 1#1: worker process 51 exited with code 0
+2026/07/29 00:03:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:03:54 [notice] 1#1: signal 17 (SIGCHLD) received from 48
+2026/07/29 00:03:54 [notice] 1#1: worker process 48 exited with code 0
+2026/07/29 00:03:54 [notice] 1#1: worker process 50 exited with code 0
+2026/07/29 00:03:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:03:54 [notice] 1#1: signal 17 (SIGCHLD) received from 49
+2026/07/29 00:03:54 [notice] 1#1: worker process 49 exited with code 0
+2026/07/29 00:03:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:05:34 [notice] 86#86: signal process started
+2026/07/29 00:05:34 [notice] 1#1: signal 1 (SIGHUP) received from 86, reconfiguring
+2026/07/29 00:05:34 [notice] 1#1: reconfiguring
+2026/07/29 00:05:34 [notice] 1#1: using the "epoll" event method
+2026/07/29 00:05:34 [notice] 1#1: start worker processes
+2026/07/29 00:05:34 [notice] 1#1: start worker process 92
+2026/07/29 00:05:34 [notice] 1#1: start worker process 93
+2026/07/29 00:05:34 [notice] 1#1: start worker process 94
+2026/07/29 00:05:34 [notice] 1#1: start worker process 95
+2026/07/29 00:05:34 [notice] 70#70: gracefully shutting down
+2026/07/29 00:05:34 [notice] 71#71: gracefully shutting down
+2026/07/29 00:05:34 [notice] 73#73: gracefully shutting down
+2026/07/29 00:05:34 [notice] 70#70: exiting
+2026/07/29 00:05:34 [notice] 73#73: exiting
+2026/07/29 00:05:34 [notice] 72#72: gracefully shutting down
+2026/07/29 00:05:34 [notice] 71#71: exiting
+2026/07/29 00:05:34 [notice] 72#72: exiting
+2026/07/29 00:05:34 [notice] 70#70: exit
+2026/07/29 00:05:34 [notice] 72#72: exit
+2026/07/29 00:05:34 [notice] 71#71: exit
+2026/07/29 00:05:34 [notice] 73#73: exit
+2026/07/29 00:05:34 [notice] 1#1: signal 17 (SIGCHLD) received from 72
+2026/07/29 00:05:34 [notice] 1#1: worker process 71 exited with code 0
+2026/07/29 00:05:34 [notice] 1#1: worker process 72 exited with code 0
+2026/07/29 00:05:34 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:05:34 [notice] 1#1: signal 17 (SIGCHLD) received from 71
+2026/07/29 00:05:34 [notice] 1#1: signal 17 (SIGCHLD) received from 70
+2026/07/29 00:05:34 [notice] 1#1: worker process 70 exited with code 0
+2026/07/29 00:05:34 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/29 00:05:34 [notice] 1#1: signal 17 (SIGCHLD) received from 73
+2026/07/29 00:05:34 [notice] 1#1: worker process 73 exited with code 0
+2026/07/29 00:05:34 [notice] 1#1: signal 29 (SIGIO) received
