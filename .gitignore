@@ -2,3 +2,4 @@
 certbot/
 *.pem
 .github
+.logs
