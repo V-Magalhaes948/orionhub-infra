@@ -183,3 +183,318 @@
 2026/07/27 22:28:37 [error] 72#72: *1423 limiting requests, excess: 20.240 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
 2026/07/27 22:28:37 [error] 71#71: *1426 limiting requests, excess: 20.230 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
 2026/07/27 22:28:37 [error] 71#71: *1428 limiting requests, excess: 20.210 by zone "api_limit", client: 217.216.85.75, server: orionhub.space, request: "GET /api/ HTTP/2.0", host: "orionhub.space"
+2026/07/28 23:10:50 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:10:50 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:10:50 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:10:50 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:10:50 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:10:50 [notice] 1#1: start worker processes
+2026/07/28 23:10:50 [notice] 1#1: start worker process 21
+2026/07/28 23:10:50 [notice] 1#1: start worker process 22
+2026/07/28 23:10:50 [notice] 1#1: start worker process 23
+2026/07/28 23:10:50 [notice] 1#1: start worker process 24
+2026/07/28 23:14:45 [error] 24#24: *6 directory index of "/usr/share/nginx/landing/" is forbidden, client: 113.31.186.196, server: orionhub.space, request: "GET / HTTP/1.1", host: "orionhub.space"
+2026/07/28 23:16:54 [error] 22#22: *9 directory index of "/usr/share/nginx/landing/" is forbidden, client: 201.75.182.173, server: orionhub.space, request: "GET / HTTP/2.0", host: "www.orionhub.space"
+2026/07/28 23:18:14 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/07/28 23:18:14 [notice] 21#21: gracefully shutting down
+2026/07/28 23:18:14 [notice] 24#24: gracefully shutting down
+2026/07/28 23:18:14 [notice] 21#21: exiting
+2026/07/28 23:18:14 [notice] 24#24: exiting
+2026/07/28 23:18:14 [notice] 21#21: exit
+2026/07/28 23:18:14 [notice] 24#24: exit
+2026/07/28 23:18:14 [notice] 22#22: gracefully shutting down
+2026/07/28 23:18:14 [notice] 22#22: exiting
+2026/07/28 23:18:14 [notice] 22#22: exit
+2026/07/28 23:18:14 [notice] 23#23: gracefully shutting down
+2026/07/28 23:18:14 [notice] 23#23: exiting
+2026/07/28 23:18:14 [notice] 23#23: exit
+2026/07/28 23:18:14 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/28 23:18:14 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:18:14 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:18:14 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:18:14 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:18:14 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:18:14 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:18:14 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:18:14 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/28 23:18:14 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:18:14 [notice] 1#1: exit
+2026/07/28 23:18:15 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:18:15 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:18:15 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:18:15 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:18:15 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:18:15 [notice] 1#1: start worker processes
+2026/07/28 23:18:15 [notice] 1#1: start worker process 21
+2026/07/28 23:18:15 [notice] 1#1: start worker process 22
+2026/07/28 23:18:15 [notice] 1#1: start worker process 23
+2026/07/28 23:18:15 [notice] 1#1: start worker process 24
+2026/07/28 23:18:19 [error] 21#21: *1 directory index of "/usr/share/nginx/landing/" is forbidden, client: 201.75.182.173, server: orionhub.space, request: "GET / HTTP/2.0", host: "www.orionhub.space"
+2026/07/28 23:20:11 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/07/28 23:20:11 [notice] 23#23: gracefully shutting down
+2026/07/28 23:20:11 [notice] 23#23: exiting
+2026/07/28 23:20:11 [notice] 21#21: gracefully shutting down
+2026/07/28 23:20:11 [notice] 21#21: exiting
+2026/07/28 23:20:11 [notice] 21#21: exit
+2026/07/28 23:20:11 [notice] 24#24: gracefully shutting down
+2026/07/28 23:20:11 [notice] 22#22: gracefully shutting down
+2026/07/28 23:20:11 [notice] 22#22: exiting
+2026/07/28 23:20:11 [notice] 22#22: exit
+2026/07/28 23:20:11 [notice] 23#23: exit
+2026/07/28 23:20:11 [notice] 24#24: exiting
+2026/07/28 23:20:11 [notice] 24#24: exit
+2026/07/28 23:20:11 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/28 23:20:11 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:20:11 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:20:11 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:20:11 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:20:11 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:20:11 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/28 23:20:11 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:20:11 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:20:11 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:20:11 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:20:11 [notice] 1#1: exit
+2026/07/28 23:20:11 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:20:11 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:20:11 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:20:11 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:20:11 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:20:11 [notice] 1#1: start worker processes
+2026/07/28 23:20:11 [notice] 1#1: start worker process 21
+2026/07/28 23:20:11 [notice] 1#1: start worker process 22
+2026/07/28 23:20:11 [notice] 1#1: start worker process 23
+2026/07/28 23:20:11 [notice] 1#1: start worker process 24
+2026/07/28 23:20:31 [warn] 23#23: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/00/0000000001 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /assets/logo-BfTuzxKa.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-BfTuzxKa.png", host: "www.orionhub.space", referrer: "https://www.orionhub.space/login"
+2026/07/28 23:20:31 [warn] 23#23: *1 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/00/0000000002 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "www.orionhub.space", referrer: "https://www.orionhub.space/login"
+2026/07/28 23:23:28 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/07/28 23:23:28 [notice] 23#23: gracefully shutting down
+2026/07/28 23:23:28 [notice] 22#22: gracefully shutting down
+2026/07/28 23:23:28 [notice] 22#22: exiting
+2026/07/28 23:23:28 [notice] 21#21: gracefully shutting down
+2026/07/28 23:23:28 [notice] 21#21: exiting
+2026/07/28 23:23:28 [notice] 22#22: exit
+2026/07/28 23:23:28 [notice] 21#21: exit
+2026/07/28 23:23:28 [notice] 24#24: gracefully shutting down
+2026/07/28 23:23:28 [notice] 24#24: exiting
+2026/07/28 23:23:28 [notice] 24#24: exit
+2026/07/28 23:23:28 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:23:28 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:23:28 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:23:28 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:23:28 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:23:28 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:23:28 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:23:28 [notice] 23#23: exiting
+2026/07/28 23:23:28 [notice] 23#23: exit
+2026/07/28 23:23:28 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/28 23:23:28 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:23:28 [notice] 1#1: exit
+2026/07/28 23:23:29 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:23:29 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:23:29 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:23:29 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:23:29 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:23:29 [notice] 1#1: start worker processes
+2026/07/28 23:23:29 [notice] 1#1: start worker process 21
+2026/07/28 23:23:29 [notice] 1#1: start worker process 22
+2026/07/28 23:23:29 [notice] 1#1: start worker process 23
+2026/07/28 23:23:29 [notice] 1#1: start worker process 24
+2026/07/28 23:31:32 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/07/28 23:31:32 [notice] 21#21: gracefully shutting down
+2026/07/28 23:31:32 [notice] 21#21: exiting
+2026/07/28 23:31:32 [notice] 23#23: gracefully shutting down
+2026/07/28 23:31:32 [notice] 23#23: exiting
+2026/07/28 23:31:32 [notice] 21#21: exit
+2026/07/28 23:31:32 [notice] 24#24: gracefully shutting down
+2026/07/28 23:31:32 [notice] 24#24: exiting
+2026/07/28 23:31:32 [notice] 22#22: gracefully shutting down
+2026/07/28 23:31:32 [notice] 22#22: exiting
+2026/07/28 23:31:32 [notice] 22#22: exit
+2026/07/28 23:31:32 [notice] 24#24: exit
+2026/07/28 23:31:32 [notice] 23#23: exit
+2026/07/28 23:31:32 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:31:32 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:31:32 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:31:32 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/28 23:31:32 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:31:32 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:31:32 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:31:32 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:31:32 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:31:32 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/28 23:31:32 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:31:32 [notice] 1#1: exit
+2026/07/28 23:31:35 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:31:35 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:31:35 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:31:35 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:31:35 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:31:35 [notice] 1#1: start worker processes
+2026/07/28 23:31:35 [notice] 1#1: start worker process 21
+2026/07/28 23:31:35 [notice] 1#1: start worker process 22
+2026/07/28 23:31:35 [notice] 1#1: start worker process 23
+2026/07/28 23:31:35 [notice] 1#1: start worker process 24
+2026/07/28 23:42:33 [notice] 1#1: signal 17 (SIGCHLD) received from 65
+2026/07/28 23:42:33 [notice] 1#1: unknown process 65 exited with code 1
+2026/07/28 23:52:01 [notice] 113#113: signal process started
+2026/07/28 23:52:01 [notice] 1#1: signal 1 (SIGHUP) received from 113, reconfiguring
+2026/07/28 23:52:01 [notice] 1#1: reconfiguring
+2026/07/28 23:52:01 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:52:01 [notice] 1#1: start worker processes
+2026/07/28 23:52:01 [notice] 1#1: start worker process 120
+2026/07/28 23:52:01 [notice] 1#1: start worker process 121
+2026/07/28 23:52:01 [notice] 1#1: start worker process 122
+2026/07/28 23:52:01 [notice] 1#1: start worker process 123
+2026/07/28 23:52:01 [notice] 21#21: gracefully shutting down
+2026/07/28 23:52:01 [notice] 21#21: exiting
+2026/07/28 23:52:01 [notice] 23#23: gracefully shutting down
+2026/07/28 23:52:01 [notice] 22#22: gracefully shutting down
+2026/07/28 23:52:01 [notice] 24#24: gracefully shutting down
+2026/07/28 23:52:01 [notice] 23#23: exiting
+2026/07/28 23:52:01 [notice] 22#22: exiting
+2026/07/28 23:52:01 [notice] 24#24: exiting
+2026/07/28 23:52:01 [notice] 22#22: exit
+2026/07/28 23:52:01 [notice] 21#21: exit
+2026/07/28 23:52:01 [notice] 23#23: exit
+2026/07/28 23:52:01 [notice] 24#24: exit
+2026/07/28 23:52:01 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:52:01 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:52:01 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:52:01 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:52:01 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:52:01 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:52:01 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:52:01 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:52:01 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/28 23:54:18 [warn] 120#120: *134 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/00/0000000001 while reading upstream, client: 101.36.127.85, server: orionhub.space, request: "GET /assets/logo-preenchida-OBnBmIPD.png HTTP/1.1", upstream: "http://172.19.0.6:80/assets/logo-preenchida-OBnBmIPD.png", host: "www.orionhub.space"
+2026/07/28 23:54:26 [notice] 124#124: signal process started
+2026/07/28 23:54:26 [notice] 1#1: signal 1 (SIGHUP) received from 124, reconfiguring
+2026/07/28 23:54:26 [notice] 1#1: reconfiguring
+2026/07/28 23:54:26 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:54:26 [notice] 1#1: start worker processes
+2026/07/28 23:54:26 [notice] 1#1: start worker process 130
+2026/07/28 23:54:26 [notice] 1#1: start worker process 131
+2026/07/28 23:54:26 [notice] 1#1: start worker process 132
+2026/07/28 23:54:26 [notice] 1#1: start worker process 133
+2026/07/28 23:54:26 [notice] 120#120: gracefully shutting down
+2026/07/28 23:54:26 [notice] 122#122: gracefully shutting down
+2026/07/28 23:54:26 [notice] 123#123: gracefully shutting down
+2026/07/28 23:54:26 [notice] 121#121: gracefully shutting down
+2026/07/28 23:54:26 [notice] 123#123: exiting
+2026/07/28 23:54:26 [notice] 120#120: exiting
+2026/07/28 23:54:26 [notice] 122#122: exiting
+2026/07/28 23:54:26 [notice] 121#121: exiting
+2026/07/28 23:54:26 [notice] 123#123: exit
+2026/07/28 23:54:26 [notice] 120#120: exit
+2026/07/28 23:54:26 [notice] 122#122: exit
+2026/07/28 23:54:26 [notice] 121#121: exit
+2026/07/28 23:54:26 [notice] 1#1: signal 17 (SIGCHLD) received from 122
+2026/07/28 23:54:26 [notice] 1#1: worker process 120 exited with code 0
+2026/07/28 23:54:26 [notice] 1#1: worker process 122 exited with code 0
+2026/07/28 23:54:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:54:26 [notice] 1#1: signal 17 (SIGCHLD) received from 121
+2026/07/28 23:54:26 [notice] 1#1: worker process 121 exited with code 0
+2026/07/28 23:54:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:54:26 [notice] 1#1: signal 17 (SIGCHLD) received from 123
+2026/07/28 23:54:26 [notice] 1#1: worker process 123 exited with code 0
+2026/07/28 23:54:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:19 [notice] 158#158: signal process started
+2026/07/28 23:57:19 [notice] 1#1: signal 1 (SIGHUP) received from 158, reconfiguring
+2026/07/28 23:57:19 [notice] 1#1: reconfiguring
+2026/07/28 23:57:19 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:57:19 [notice] 1#1: start worker processes
+2026/07/28 23:57:19 [notice] 1#1: start worker process 164
+2026/07/28 23:57:19 [notice] 1#1: start worker process 165
+2026/07/28 23:57:19 [notice] 1#1: start worker process 166
+2026/07/28 23:57:19 [notice] 1#1: start worker process 167
+2026/07/28 23:57:19 [notice] 133#133: gracefully shutting down
+2026/07/28 23:57:19 [notice] 130#130: gracefully shutting down
+2026/07/28 23:57:19 [notice] 131#131: gracefully shutting down
+2026/07/28 23:57:19 [notice] 133#133: exiting
+2026/07/28 23:57:19 [notice] 131#131: exiting
+2026/07/28 23:57:19 [notice] 130#130: exiting
+2026/07/28 23:57:19 [notice] 131#131: exit
+2026/07/28 23:57:19 [notice] 133#133: exit
+2026/07/28 23:57:19 [notice] 130#130: exit
+2026/07/28 23:57:19 [notice] 132#132: gracefully shutting down
+2026/07/28 23:57:19 [notice] 132#132: exiting
+2026/07/28 23:57:19 [notice] 132#132: exit
+2026/07/28 23:57:19 [notice] 1#1: signal 17 (SIGCHLD) received from 130
+2026/07/28 23:57:19 [notice] 1#1: worker process 130 exited with code 0
+2026/07/28 23:57:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:19 [notice] 1#1: signal 17 (SIGCHLD) received from 133
+2026/07/28 23:57:19 [notice] 1#1: worker process 132 exited with code 0
+2026/07/28 23:57:19 [notice] 1#1: worker process 133 exited with code 0
+2026/07/28 23:57:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:19 [notice] 1#1: signal 17 (SIGCHLD) received from 132
+2026/07/28 23:57:19 [notice] 1#1: signal 17 (SIGCHLD) received from 131
+2026/07/28 23:57:19 [notice] 1#1: worker process 131 exited with code 0
+2026/07/28 23:57:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:54 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/07/28 23:57:54 [notice] 164#164: gracefully shutting down
+2026/07/28 23:57:54 [notice] 164#164: exiting
+2026/07/28 23:57:54 [notice] 166#166: gracefully shutting down
+2026/07/28 23:57:54 [notice] 166#166: exiting
+2026/07/28 23:57:54 [notice] 164#164: exit
+2026/07/28 23:57:54 [notice] 165#165: gracefully shutting down
+2026/07/28 23:57:54 [notice] 165#165: exiting
+2026/07/28 23:57:54 [notice] 166#166: exit
+2026/07/28 23:57:54 [notice] 167#167: gracefully shutting down
+2026/07/28 23:57:54 [notice] 167#167: exiting
+2026/07/28 23:57:54 [notice] 165#165: exit
+2026/07/28 23:57:54 [notice] 167#167: exit
+2026/07/28 23:57:54 [notice] 1#1: signal 17 (SIGCHLD) received from 164
+2026/07/28 23:57:54 [notice] 1#1: worker process 164 exited with code 0
+2026/07/28 23:57:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:54 [notice] 1#1: signal 17 (SIGCHLD) received from 167
+2026/07/28 23:57:54 [notice] 1#1: worker process 167 exited with code 0
+2026/07/28 23:57:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:54 [notice] 1#1: signal 17 (SIGCHLD) received from 166
+2026/07/28 23:57:54 [notice] 1#1: worker process 166 exited with code 0
+2026/07/28 23:57:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:57:54 [notice] 1#1: signal 17 (SIGCHLD) received from 165
+2026/07/28 23:57:54 [notice] 1#1: worker process 165 exited with code 0
+2026/07/28 23:57:54 [notice] 1#1: exit
+2026/07/28 23:57:55 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:57:55 [notice] 1#1: nginx/1.31.3
+2026/07/28 23:57:55 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/07/28 23:57:55 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/07/28 23:57:55 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/07/28 23:57:55 [notice] 1#1: start worker processes
+2026/07/28 23:57:55 [notice] 1#1: start worker process 21
+2026/07/28 23:57:55 [notice] 1#1: start worker process 22
+2026/07/28 23:57:55 [notice] 1#1: start worker process 23
+2026/07/28 23:57:55 [notice] 1#1: start worker process 24
+2026/07/28 23:58:55 [notice] 42#42: signal process started
+2026/07/28 23:58:55 [notice] 1#1: signal 1 (SIGHUP) received from 42, reconfiguring
+2026/07/28 23:58:55 [notice] 1#1: reconfiguring
+2026/07/28 23:58:55 [notice] 1#1: using the "epoll" event method
+2026/07/28 23:58:55 [notice] 1#1: start worker processes
+2026/07/28 23:58:55 [notice] 1#1: start worker process 48
+2026/07/28 23:58:55 [notice] 1#1: start worker process 49
+2026/07/28 23:58:55 [notice] 1#1: start worker process 50
+2026/07/28 23:58:55 [notice] 1#1: start worker process 51
+2026/07/28 23:58:55 [notice] 21#21: gracefully shutting down
+2026/07/28 23:58:55 [notice] 22#22: gracefully shutting down
+2026/07/28 23:58:55 [notice] 24#24: gracefully shutting down
+2026/07/28 23:58:55 [notice] 23#23: gracefully shutting down
+2026/07/28 23:58:55 [notice] 21#21: exiting
+2026/07/28 23:58:55 [notice] 22#22: exiting
+2026/07/28 23:58:55 [notice] 24#24: exiting
+2026/07/28 23:58:55 [notice] 22#22: exit
+2026/07/28 23:58:55 [notice] 21#21: exit
+2026/07/28 23:58:55 [notice] 24#24: exit
+2026/07/28 23:58:55 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/07/28 23:58:55 [notice] 1#1: worker process 21 exited with code 0
+2026/07/28 23:58:55 [notice] 1#1: worker process 22 exited with code 0
+2026/07/28 23:58:55 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:58:55 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/07/28 23:58:55 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/07/28 23:58:55 [notice] 1#1: worker process 24 exited with code 0
+2026/07/28 23:58:55 [notice] 1#1: signal 29 (SIGIO) received
+2026/07/28 23:58:55 [notice] 23#23: exiting
+2026/07/28 23:58:55 [notice] 23#23: exit
+2026/07/28 23:58:55 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/07/28 23:58:55 [notice] 1#1: worker process 23 exited with code 0
+2026/07/28 23:58:55 [notice] 1#1: signal 29 (SIGIO) received
