@@ -131,7 +131,17 @@ services:
     restart: unless-stopped
     networks:
       - orionhub_net
-    # sem "ports" — só o nginx principal fala com ele, via proxy_pass http://frontend:80
+
+  storefront-olfater-perfum:
+    build:
+      context: ./olfater-perfum
+      args:
+        VITE_API_URL: https://orionhub.space/api
+        VITE_STORE_SLUG: olfater-perfum
+        VITE_STORE_WHATSAPP: "558399286997"
+    restart: unless-stopped
+    networks:
+      - orionhub_net
 
   nginx:
     image: nginx:alpine
