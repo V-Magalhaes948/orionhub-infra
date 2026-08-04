@@ -132,6 +132,14 @@ services:
     networks:
       - orionhub_net
 
+  landing:
+    build:
+      context: ../orionhub-landing
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    networks:
+      - orionhub_net
+
   storefront-olfater-perfum:
     build:
       context: ./olfater-perfum
@@ -152,12 +160,12 @@ services:
     volumes:
       - ./nginx/conf.d:/etc/nginx/conf.d:ro
       - ./nginx/logs:/var/log/nginx
-      - ./landing-dist:/usr/share/nginx/landing:ro
       - certbot_certs:/etc/letsencrypt
       - certbot_www:/var/www/certbot
     depends_on:
       - api
       - frontend
+      - landing
     networks:
       - orionhub_net
 
