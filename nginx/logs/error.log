@@ -2267,3 +2267,308 @@
 2026/08/04 13:00:12 [notice] 1#1: signal 17 (SIGCHLD) received from 39
 2026/08/04 13:00:12 [notice] 1#1: worker process 39 exited with code 0
 2026/08/04 13:00:12 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:24:31 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/08/04 13:24:31 [notice] 48#48: gracefully shutting down
+2026/08/04 13:24:31 [notice] 50#50: gracefully shutting down
+2026/08/04 13:24:31 [notice] 49#49: gracefully shutting down
+2026/08/04 13:24:31 [notice] 51#51: gracefully shutting down
+2026/08/04 13:24:31 [notice] 48#48: exiting
+2026/08/04 13:24:31 [notice] 51#51: exiting
+2026/08/04 13:24:31 [notice] 49#49: exiting
+2026/08/04 13:24:31 [notice] 51#51: exit
+2026/08/04 13:24:31 [notice] 48#48: exit
+2026/08/04 13:24:31 [notice] 49#49: exit
+2026/08/04 13:24:31 [notice] 1#1: signal 17 (SIGCHLD) received from 51
+2026/08/04 13:24:31 [notice] 1#1: worker process 51 exited with code 0
+2026/08/04 13:24:31 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:24:31 [notice] 1#1: signal 17 (SIGCHLD) received from 48
+2026/08/04 13:24:31 [notice] 1#1: worker process 48 exited with code 0
+2026/08/04 13:24:31 [notice] 1#1: worker process 49 exited with code 0
+2026/08/04 13:24:31 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:24:31 [notice] 50#50: exiting
+2026/08/04 13:24:31 [notice] 50#50: exit
+2026/08/04 13:24:31 [notice] 1#1: signal 17 (SIGCHLD) received from 50
+2026/08/04 13:24:31 [notice] 1#1: worker process 50 exited with code 0
+2026/08/04 13:24:31 [notice] 1#1: exit
+2026/08/04 13:24:34 [notice] 1#1: using the "epoll" event method
+2026/08/04 13:24:34 [notice] 1#1: nginx/1.31.3
+2026/08/04 13:24:34 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/08/04 13:24:34 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/08/04 13:24:34 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/08/04 13:24:34 [notice] 1#1: start worker processes
+2026/08/04 13:24:34 [notice] 1#1: start worker process 21
+2026/08/04 13:24:34 [notice] 1#1: start worker process 22
+2026/08/04 13:24:34 [notice] 1#1: start worker process 23
+2026/08/04 13:24:34 [notice] 1#1: start worker process 24
+2026/08/04 13:24:35 [error] 21#21: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /socket.io/?EIO=4&transport=polling&t=owiucagi HTTP/2.0", upstream: "http://172.19.0.7:3001/socket.io/?EIO=4&transport=polling&t=owiucagi", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/08/04 13:24:37 [error] 21#21: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /socket.io/?EIO=4&transport=polling&t=ownh45h2 HTTP/2.0", upstream: "http://172.19.0.7:3001/socket.io/?EIO=4&transport=polling&t=ownh45h2", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/08/04 13:26:08 [error] 22#22: *10 connect() failed (111: Connection refused) while connecting to upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /socket.io/?EIO=4&transport=polling&t=oyloxnvr HTTP/2.0", upstream: "http://172.19.0.7:3001/socket.io/?EIO=4&transport=polling&t=oyloxnvr", host: "orionhub.space", referrer: "https://orionhub.space/login"
+2026/08/04 13:29:25 [notice] 30#30: signal process started
+2026/08/04 13:29:25 [notice] 1#1: signal 1 (SIGHUP) received from 30, reconfiguring
+2026/08/04 13:29:25 [notice] 1#1: reconfiguring
+2026/08/04 13:29:25 [notice] 1#1: using the "epoll" event method
+2026/08/04 13:29:25 [notice] 1#1: start worker processes
+2026/08/04 13:29:25 [notice] 1#1: start worker process 36
+2026/08/04 13:29:25 [notice] 1#1: start worker process 37
+2026/08/04 13:29:25 [notice] 1#1: start worker process 38
+2026/08/04 13:29:25 [notice] 1#1: start worker process 39
+2026/08/04 13:29:25 [notice] 22#22: gracefully shutting down
+2026/08/04 13:29:25 [notice] 21#21: gracefully shutting down
+2026/08/04 13:29:25 [notice] 22#22: exiting
+2026/08/04 13:29:25 [notice] 21#21: exiting
+2026/08/04 13:29:25 [notice] 21#21: exit
+2026/08/04 13:29:25 [notice] 22#22: exit
+2026/08/04 13:29:25 [notice] 24#24: gracefully shutting down
+2026/08/04 13:29:25 [notice] 24#24: exiting
+2026/08/04 13:29:25 [notice] 24#24: exit
+2026/08/04 13:29:25 [notice] 23#23: gracefully shutting down
+2026/08/04 13:29:25 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/08/04 13:29:25 [notice] 1#1: worker process 21 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: worker process 22 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:29:25 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/08/04 13:29:25 [notice] 1#1: worker process 24 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:29:25 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/08/04 13:29:25 [notice] 37#37: gracefully shutting down
+2026/08/04 13:29:25 [notice] 36#36: gracefully shutting down
+2026/08/04 13:29:25 [notice] 37#37: exiting
+2026/08/04 13:29:25 [notice] 36#36: exiting
+2026/08/04 13:29:25 [notice] 37#37: exit
+2026/08/04 13:29:25 [notice] 36#36: exit
+2026/08/04 13:29:25 [notice] 39#39: gracefully shutting down
+2026/08/04 13:29:25 [notice] 39#39: exiting
+2026/08/04 13:29:25 [notice] 39#39: exit
+2026/08/04 13:29:25 [notice] 38#38: gracefully shutting down
+2026/08/04 13:29:25 [notice] 38#38: exiting
+2026/08/04 13:29:25 [notice] 38#38: exit
+2026/08/04 13:29:25 [notice] 1#1: signal 17 (SIGCHLD) received from 37
+2026/08/04 13:29:25 [notice] 1#1: worker process 37 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:29:25 [notice] 1#1: signal 17 (SIGCHLD) received from 36
+2026/08/04 13:29:25 [notice] 1#1: worker process 36 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:29:25 [notice] 1#1: signal 17 (SIGCHLD) received from 38
+2026/08/04 13:29:25 [notice] 1#1: worker process 38 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: worker process 39 exited with code 0
+2026/08/04 13:29:25 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 13:29:36 [notice] 1#1: using the "epoll" event method
+2026/08/04 13:29:36 [notice] 1#1: nginx/1.31.3
+2026/08/04 13:29:36 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/08/04 13:29:36 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/08/04 13:29:36 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/08/04 13:29:36 [notice] 1#1: start worker processes
+2026/08/04 13:29:36 [notice] 1#1: start worker process 21
+2026/08/04 13:29:36 [notice] 1#1: start worker process 22
+2026/08/04 13:29:36 [notice] 1#1: start worker process 23
+2026/08/04 13:29:36 [notice] 1#1: start worker process 24
+2026/08/04 13:33:59 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:33:59 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:33:59 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:33:59 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:34:52 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:34:56 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:34:56 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:34:56 [error] 23#23: *8 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:35:10 [error] 24#24: *9 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 34.162.230.222, server: orionhub.space, request: "GET /robots.txt HTTP/1.1", host: "orionhub.space"
+2026/08/04 13:37:04 [error] 21#21: *12 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:37:04 [error] 21#21: *12 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:37:04 [error] 21#21: *12 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:23 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:23 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:23 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:28 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:28 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:28 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:28 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:39:33 [error] 21#21: *13 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:34 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:34 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:34 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:36 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:37 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:37 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:37 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:38 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:39 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:40 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:40 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:40 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:43 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:43 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:43 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:44 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:44 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:44 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:45 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:45 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:43:45 [error] 21#21: *15 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:33 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:33 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:33 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:34 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:34 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:34 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:35 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:35 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:35 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:36 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:36 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:36 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:37 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:38 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:38 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:38 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:39 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:50 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:50 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:45:50 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:46:00 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:46:00 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:46:00 [error] 21#21: *16 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:48:49 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:48:49 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:48:49 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:49:13 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:49:13 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:49:13 [error] 21#21: *19 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:53:12 [error] 21#21: *22 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 216.73.216.164, server: orionhub.space, request: "GET /robots.txt HTTP/2.0", host: "orionhub.space"
+2026/08/04 13:53:13 [error] 21#21: *22 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 216.73.216.164, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 13:55:15 [error] 21#21: *23 open() "/usr/share/nginx/landing/assets/index-tjfuWqd4.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-tjfuWqd4.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:55:15 [error] 21#21: *23 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:55:15 [error] 21#21: *23 open() "/usr/share/nginx/landing/assets/logo-preenchida-OBnBmIPD.png" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/logo-preenchida-OBnBmIPD.png HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 13:55:18 [error] 21#21: *23 open() "/usr/share/nginx/landing/assets/index-D86_GD4y.css" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /landing-assets/index-D86_GD4y.css HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/"
+2026/08/04 14:02:18 [notice] 61#61: signal process started
+2026/08/04 14:02:18 [notice] 1#1: signal 1 (SIGHUP) received from 61, reconfiguring
+2026/08/04 14:02:18 [notice] 1#1: reconfiguring
+2026/08/04 14:02:18 [notice] 1#1: using the "epoll" event method
+2026/08/04 14:02:18 [notice] 1#1: start worker processes
+2026/08/04 14:02:18 [notice] 1#1: start worker process 67
+2026/08/04 14:02:18 [notice] 1#1: start worker process 68
+2026/08/04 14:02:18 [notice] 1#1: start worker process 69
+2026/08/04 14:02:18 [notice] 1#1: start worker process 70
+2026/08/04 14:02:19 [notice] 22#22: gracefully shutting down
+2026/08/04 14:02:19 [notice] 24#24: gracefully shutting down
+2026/08/04 14:02:19 [notice] 21#21: gracefully shutting down
+2026/08/04 14:02:19 [notice] 24#24: exiting
+2026/08/04 14:02:19 [notice] 21#21: exiting
+2026/08/04 14:02:19 [notice] 22#22: exiting
+2026/08/04 14:02:19 [notice] 23#23: gracefully shutting down
+2026/08/04 14:02:19 [notice] 24#24: exit
+2026/08/04 14:02:19 [notice] 23#23: exiting
+2026/08/04 14:02:19 [notice] 21#21: exit
+2026/08/04 14:02:19 [notice] 23#23: exit
+2026/08/04 14:02:19 [notice] 22#22: exit
+2026/08/04 14:02:19 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/08/04 14:02:19 [notice] 1#1: worker process 24 exited with code 0
+2026/08/04 14:02:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 14:02:19 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2026/08/04 14:02:19 [notice] 1#1: worker process 23 exited with code 0
+2026/08/04 14:02:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 14:02:19 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/08/04 14:02:19 [notice] 1#1: worker process 21 exited with code 0
+2026/08/04 14:02:19 [notice] 1#1: worker process 22 exited with code 0
+2026/08/04 14:02:19 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 14:02:19 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/08/04 14:03:06 [error] 69#69: *30 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 142.44.233.63, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 14:58:35 [error] 67#67: *49 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 118.194.250.22, server: orionhub.space, request: "GET /sitemap.xml HTTP/1.1", host: "orionhub.space"
+2026/08/04 14:58:35 [error] 67#67: *50 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 118.194.250.22, server: orionhub.space, request: "GET /robots.txt HTTP/1.1", host: "orionhub.space"
+2026/08/04 14:58:59 [error] 68#68: *56 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 45.194.70.249, server: orionhub.space, request: "GET /sitemap.xml HTTP/1.1", host: "orionhub.space"
+2026/08/04 14:58:59 [error] 68#68: *57 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 45.194.70.249, server: orionhub.space, request: "GET /robots.txt HTTP/1.1", host: "orionhub.space"
+2026/08/04 14:59:27 [error] 68#68: *58 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 173.252.70.68, server: orionhub.space, request: "GET /robots.txt HTTP/2.0", host: "orionhub.space"
+2026/08/04 15:39:43 [error] 68#68: *127 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 148.113.130.140, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 15:50:01 [error] 70#70: *139 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 57.141.0.63, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 16:12:48 [warn] 69#69: *156 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/00/0000000001 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /lojas/olfater-perfum/assets/index-CEsss4gO.js HTTP/2.0", upstream: "http://172.19.0.5:80/lojas/olfater-perfum/assets/index-CEsss4gO.js", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:12:49 [warn] 69#69: *156 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/00/0000000002 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /uploads/products/ef1f37dd2189653beb859cf25081230d.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/ef1f37dd2189653beb859cf25081230d.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:12:49 [warn] 69#69: *156 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/00/0000000003 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /uploads/products/14dff7cf127c5ed94508410271b1f7c5.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/14dff7cf127c5ed94508410271b1f7c5.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:12:49 [warn] 69#69: *156 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/00/0000000004 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:12:49 [warn] 69#69: *156 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/00/0000000005 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /uploads/products/20ac932d824d7e9828d1eb7ba1852264.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/20ac932d824d7e9828d1eb7ba1852264.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:06 [warn] 69#69: *174 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/00/0000000006 while reading upstream, client: 201.75.182.173, server: orionhub.space, request: "GET /lojas/olfater-perfum/assets/logo-tluF_5_B.svg HTTP/1.1", upstream: "http://172.19.0.5:80/lojas/olfater-perfum/assets/logo-tluF_5_B.svg", host: "orionhub.space"
+2026/08/04 16:13:15 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/00/0000000007 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /lojas/olfater-perfum/assets/index-CEsss4gO.js HTTP/2.0", upstream: "http://172.19.0.5:80/lojas/olfater-perfum/assets/index-CEsss4gO.js", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:25 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/8/00/0000000008 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /uploads/products/61b8d3965a49aeac5f46ce3fc6e52ca2.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/61b8d3965a49aeac5f46ce3fc6e52ca2.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:25 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/9/00/0000000009 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /uploads/products/14dff7cf127c5ed94508410271b1f7c5.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/14dff7cf127c5ed94508410271b1f7c5.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:25 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/0/01/0000000010 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /uploads/products/20ac932d824d7e9828d1eb7ba1852264.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/20ac932d824d7e9828d1eb7ba1852264.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:25 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/1/01/0000000011 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:13:25 [warn] 69#69: *177 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/2/01/0000000012 while reading upstream, client: 191.31.52.61, server: orionhub.space, request: "GET /uploads/products/ef1f37dd2189653beb859cf25081230d.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/ef1f37dd2189653beb859cf25081230d.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:16:11 [warn] 69#69: *228 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/3/01/0000000013 while reading upstream, client: 181.77.98.163, server: orionhub.space, request: "GET /lojas/olfater-perfum/assets/logo-tluF_5_B.svg HTTP/2.0", upstream: "http://172.19.0.5:80/lojas/olfater-perfum/assets/logo-tluF_5_B.svg", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:16:17 [warn] 69#69: *228 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/4/01/0000000014 while reading upstream, client: 181.77.98.163, server: orionhub.space, request: "GET /uploads/products/20ac932d824d7e9828d1eb7ba1852264.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/20ac932d824d7e9828d1eb7ba1852264.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:16:17 [warn] 69#69: *228 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/5/01/0000000015 while reading upstream, client: 181.77.98.163, server: orionhub.space, request: "GET /uploads/products/61b8d3965a49aeac5f46ce3fc6e52ca2.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/61b8d3965a49aeac5f46ce3fc6e52ca2.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:16:17 [warn] 69#69: *228 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/6/01/0000000016 while reading upstream, client: 181.77.98.163, server: orionhub.space, request: "GET /uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/c8a0a3d62bcdce04e1cc3607563edec4.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 16:16:17 [warn] 69#69: *228 an upstream response is buffered to a temporary file /var/cache/nginx/proxy_temp/7/01/0000000017 while reading upstream, client: 181.77.98.163, server: orionhub.space, request: "GET /uploads/products/14dff7cf127c5ed94508410271b1f7c5.png HTTP/2.0", upstream: "http://172.19.0.7:3001/uploads/products/14dff7cf127c5ed94508410271b1f7c5.png", host: "orionhub.space", referrer: "https://orionhub.space/lojas/olfater-perfum/"
+2026/08/04 17:08:04 [error] 67#67: *276 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 142.44.225.192, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 18:33:04 [error] 70#70: *493 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 142.44.228.98, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 20:03:14 [error] 69#69: *606 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 167.114.139.162, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 20:29:26 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 20:30:20 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 20:30:33 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 20:30:36 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 20:30:41 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 20:30:42 [error] 67#67: *625 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 191.31.52.61, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 21:18:26 [error] 70#70: *721 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 21:18:55 [error] 70#70: *721 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 21:26:07 [error] 69#69: *755 open() "/usr/share/nginx/html/assets/Index-CQUXqWLy.js" failed (2: No such file or directory), client: 201.75.182.173, server: orionhub.space, request: "GET /assets/Index-CQUXqWLy.js HTTP/2.0", host: "orionhub.space", referrer: "https://orionhub.space/register"
+2026/08/04 21:42:55 [error] 69#69: *772 open() "/usr/share/nginx/landing/robots.txt" failed (2: No such file or directory), client: 51.195.215.54, server: orionhub.space, request: "GET /robots.txt HTTP/2.0", host: "orionhub.space"
+2026/08/04 21:42:56 [error] 69#69: *773 open() "/usr/share/nginx/landing/sitemap.xml" failed (2: No such file or directory), client: 51.89.129.39, server: orionhub.space, request: "GET /sitemap.xml HTTP/2.0", host: "orionhub.space"
+2026/08/04 22:11:54 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/08/04 22:11:54 [notice] 68#68: gracefully shutting down
+2026/08/04 22:11:54 [notice] 68#68: exiting
+2026/08/04 22:11:54 [notice] 67#67: gracefully shutting down
+2026/08/04 22:11:54 [notice] 67#67: exiting
+2026/08/04 22:11:54 [notice] 68#68: exit
+2026/08/04 22:11:54 [notice] 69#69: gracefully shutting down
+2026/08/04 22:11:54 [notice] 69#69: exiting
+2026/08/04 22:11:54 [notice] 67#67: exit
+2026/08/04 22:11:54 [notice] 70#70: gracefully shutting down
+2026/08/04 22:11:54 [notice] 70#70: exiting
+2026/08/04 22:11:54 [notice] 70#70: exit
+2026/08/04 22:11:54 [notice] 69#69: exit
+2026/08/04 22:11:54 [notice] 1#1: signal 17 (SIGCHLD) received from 68
+2026/08/04 22:11:54 [notice] 1#1: worker process 68 exited with code 0
+2026/08/04 22:11:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 22:11:54 [notice] 1#1: signal 17 (SIGCHLD) received from 67
+2026/08/04 22:11:54 [notice] 1#1: worker process 67 exited with code 0
+2026/08/04 22:11:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 22:11:54 [notice] 1#1: signal 17 (SIGCHLD) received from 70
+2026/08/04 22:11:54 [notice] 1#1: worker process 70 exited with code 0
+2026/08/04 22:11:54 [notice] 1#1: signal 29 (SIGIO) received
+2026/08/04 22:11:54 [notice] 1#1: signal 17 (SIGCHLD) received from 69
+2026/08/04 22:11:54 [notice] 1#1: worker process 69 exited with code 0
+2026/08/04 22:11:54 [notice] 1#1: exit
+2026/08/04 22:11:56 [notice] 1#1: using the "epoll" event method
+2026/08/04 22:11:56 [notice] 1#1: nginx/1.31.3
+2026/08/04 22:11:56 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/08/04 22:11:56 [notice] 1#1: OS: Linux 6.8.0-136-generic
+2026/08/04 22:11:56 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2026/08/04 22:11:56 [notice] 1#1: start worker processes
+2026/08/04 22:11:56 [notice] 1#1: start worker process 21
+2026/08/04 22:11:56 [notice] 1#1: start worker process 22
+2026/08/04 22:11:56 [notice] 1#1: start worker process 23
+2026/08/04 22:11:56 [notice] 1#1: start worker process 24

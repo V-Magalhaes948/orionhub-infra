@@ -134,7 +134,7 @@ services:
 
   landing:
     build:
-      context: ../orionhub-landing
+      context: ./landing
       dockerfile: Dockerfile
     restart: unless-stopped
     networks:
