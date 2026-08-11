@@ -3,3 +3,4 @@ certbot/
 *.pem
 .github
 .logs
+nginx/logs/*.log*
