@@ -167,6 +167,14 @@ services:
     networks:
       - orionhub_net
 
+  storefront-svl:
+    build:
+      context: ./svl-protecao
+    restart: unless-stopped
+    logging: *default-logging
+    networks:
+      - orionhub_net
+
   nginx:
     image: nginx:alpine
     restart: unless-stopped
@@ -183,6 +191,8 @@ services:
       - api
       - frontend
       - landing
+      - storefront-olfater-perfum
+      - storefront-svl
     networks:
       - orionhub_net
 
