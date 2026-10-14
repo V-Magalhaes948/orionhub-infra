@@ -76,7 +76,7 @@ services:
 
   evolution-api:
     logging: *default-logging
-    image: evoapicloud/evolution-api:v2.3.1
+    image: evoapicloud/evolution-api:v2.3.5
     restart: unless-stopped
     environment:
       - DATABASE_PROVIDER=postgresql
@@ -169,7 +169,7 @@ services:
 
   storefront-svl:
     build:
-      context: ./svl-protecao
+      context: ./storefront-svl
     restart: unless-stopped
     logging: *default-logging
     networks:
